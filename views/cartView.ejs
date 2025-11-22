@@ -1,0 +1,23 @@
+<table border="3">
+    <tr>
+        <th>Product</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>total</th>
+    </tr>
+
+    <% data.forEach((i) => { %>
+        <tr>
+            <td><%= i.product.name %></td>
+            <td><%= i.quantity %></td>
+            <td><%= i.product.price %></td>
+            <td><%= i.quantity * i.product.price %></td> 
+        </tr>
+    <% }) %>
+
+    <tr>
+        <td colspan="3" align="right">Full Total:</td>
+        <td><%= total %></td>
+    </tr>
+</table>
+Pay Now:<a href="/orderfromcart">click here</a>

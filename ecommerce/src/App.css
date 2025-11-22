@@ -1,0 +1,44 @@
+.App {
+  text-align: center;
+}
+
+.App {
+  text-align: center;
+}
+
+.input1 {
+  width: 300px;
+  padding: 12px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+}
+.button{
+  border: none;
+  border-radius: 15px;
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 14px;
+  background-color: fuchsia;
+  color: aliceblue;
+  cursor: pointer;
+  box-shadow:  0 5px 15px rgba(168, 139, 250, 0.6);;
+}
+.background{
+  height: 100vh;
+  background-image: url(./images.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login-card{
+  border-radius: 20px;
+  background-color: azure;
+  padding: 30px 20px;
+  
+}
+

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table border="3">
+        <tr>
+            <th>Date</th>
+            <th>complaint</th>
+            <th>User Name</th>
+        </tr>
+        <% data.forEach((i)=>{
+            %>
+            <tr>
+                <td>
+                    <%= i.date %>
+                </td>
+                <td>
+                    <%= i.compliant %>
+                </td>
+                <td>
+                    <% if (i.user_id) { %>
+                    <%= i.user_id.name %>
+                <% } else { %>
+                    Unknown User
+                    <% } %>
+                        </td>
+                        <td><a href="/rply/<%= i.id %>">Reply</a></td>
+            </tr>
+            <% }) %>
+    </table>
+</body>
+
+</html>

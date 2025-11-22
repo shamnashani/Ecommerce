@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="3">
+        <tr>
+            <th>user</th>
+            <th>Product</th>
+            <th>Total Price</th>
+            <th>Quantity</th>
+        </tr>
+        <% data.forEach((i)=>{
+            %>
+        <tr>
+            <td><%= i.user_id.name%></td>
+            <td><%= i.product_id.name %></td>
+            <td><%= i.totalprice %></td> 
+            <td><%= i.quantity  %></td>
+        </tr>
+        <% })%>
+    </table>
+</body>
+</html>

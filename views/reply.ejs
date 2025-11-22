@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reply to Complaint</title>
+</head>
+<body>
+    <form method="post" action="/rplypost">
+        <input type="hidden" name="id" value="<%= data._id %>">
+        Reply: <input type="text" name="rply" required><br><br>
+        <input type="submit" value="Send">
+    </form>
+</body>
+</html>

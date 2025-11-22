@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Photo</th>
+        </tr>
+        <% data.forEach((i)=>{
+            %>
+        <tr>
+            <td><%= i.name %></td>
+            <td><%= i.price %></td>
+            <td><%= i.category %></td>
+            <td><%= i.description %></td>
+            <td><%= data.seller_id.name %></td>
+            <td><img src="/<%= i.photo %>"></td>
+        </tr>
+        <% }) %>
+    </table>
+    
+</body>
+</html>
